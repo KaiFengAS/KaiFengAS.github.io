@@ -1,0 +1,87 @@
+% Compile with pdflatex. The CV is self-contained.
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,ragged2e}
+\usepackage[left=17mm,right=17mm,top=16mm,bottom=15mm]{geometry}
+\usepackage[hidelinks,pdftitle={Kai Feng | Curriculum Vitae},pdfauthor={Kai Feng}]{hyperref}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\JustifyingParindent}{0pt}
+\setlength{\parskip}{0pt}
+\newlength{\labelwidthcv}
+\setlength{\labelwidthcv}{26mm}
+\newcommand{\cvsection}[3][\raggedright]{%
+  \par\addvspace{13pt}\noindent
+  \begin{minipage}[t]{\labelwidthcv}\raggedright\scshape #2\end{minipage}\hspace{4mm}%
+  \begin{minipage}[t]{\dimexpr\linewidth-\labelwidthcv-4mm\relax}
+    #1#3%
+  \end{minipage}\par}
+\newcommand{\nextitem}{\par\vspace{4pt}}
+\newcommand{\dated}[2]{#1\hfill\mbox{#2}\par}
+\newcommand{\paper}[1]{“#1”}
+\begin{document}
+\fontsize{11}{14}\selectfont
+
+{\fontsize{23}{25}\selectfont Kai Feng}\hfill{\small December 2026}\par
+\vspace{6pt}
+\hrule height 0.4pt
+
+\cvsection{Contact\\Information}{%
+  Room 308, Mingde Main Building, Renmin University of China\\
+  Email: \href{mailto:kfeng@ruc.edu.cn}{kfeng@ruc.edu.cn}}
+
+\cvsection{Employment}{%
+  \textbf{Lecturer in Finance}, School of Finance, Renmin University of China}
+
+\cvsection{Education}{%
+  \dated{Ph.D. in Economics, \textbf{Tsinghua University}}{2026}
+  \dated{M.E. in Computer Science and Technology, \textbf{Beihang University}}{2021}
+  \dated{B.E. in Computer Science and Technology, \textbf{Beihang University}}{2018}
+  \dated{B.S. in Mathematics (dual degree), \textbf{Beihang University}}{2018}}
+
+\cvsection{Academic\\Visits}{%
+  \dated{Visiting Student, \textbf{MIT}}{Oct. 2025--Feb. 2026}
+  \dated{Visiting Student Researcher, \textbf{Stanford University}}{Oct. 2023--Feb. 2024}}
+
+\cvsection{Research\\Interests}{Econometrics, machine learning, FinTech, and applied economic theory}
+
+\cvsection[\justifying]{Publications}{%
+  \paper{\href{https://doi.org/10.1080/07350015.2026.2730503}{Maximum AUC and MRC Estimation}}, with Han Hong, Jessie Li, Ke Tang, and Jingyuan Wang. \emph{Journal of Business \& Economic Statistics}, published online December 11, 2026.
+  \nextitem
+  \paper{\href{https://doi.org/10.1016/j.jeconom.2026.106217}{Statistical Inference of Optimal Allocations I: Regularities and Their Implications}}, with Han Hong and Denis Nekipelov. \emph{Journal of Econometrics} 254, Part B (2026), 106217.
+  \nextitem
+  \paper{\href{https://doi.org/10.1287/mnsc.2023.01845}{Statistical Tests for Replacing Human Decision Makers with Algorithms}}, with Han Hong, Ke Tang, and Jingyuan Wang. \emph{Management Science} 71(11) (2025), 9145--9170.}
+
+\cvsection[\justifying]{Working\\Papers}{%
+  \paper{\href{https://arxiv.org/abs/2609.38875}{Optimal Allocation and Volume under Surface}}, with Han Hong, Jessie Li, and Wenshi Wei.
+  \nextitem
+  \paper{\href{https://kaifengas.github.io/assets/pdf/JMP_Kai_November.pdf}{Variational Perspectives on Optimal Allocations}}
+  \nextitem
+  \paper{\href{https://ssrn.com/abstract=4988910}{Mitigating Moral Hazard in Delegated Investment through Recommendation Algorithms}}, with Zhiheng He and Wenshi Wei.}
+
+\cvsection[\justifying]{Work in\\Progress}{%
+  \paper{PR-Curve and PR-AUC}, with Han Hong and Denis Nekipelov.
+  \nextitem
+  \paper{Statistical Inference of Optimal Allocations II}, with Han Hong and Jessie Li.
+  \nextitem
+  \paper{Multi-Agent Reinforcement Learning in Automated Market Makers Simulation}, with Kunyan Wu and Ke Tang.}
+
+\cvsection[\justifying]{Pre-PhD\\Works}{%
+  \paper{\href{https://doi.org/10.1136/bmjopen-2020-043863}{Impact of Temperature and Relative Humidity on the Transmission of COVID-19: A Modelling Study in China and the United States}}, with Jingyuan Wang, Ke Tang, Xin Lin, Weifeng Lv, Kun Chen, and Fei Wang. \emph{BMJ Open} 11(2) (2021), e043863.
+  \nextitem
+  \paper{\href{https://doi.org/10.1109/TKDE.2019.2940950}{Deep Trajectory Recovery with Fine-Grained Calibration Using Kalman Filter}}, with Jingyuan Wang, Ning Wu, Xinxi Lu, and Wayne Xin Zhao. \emph{IEEE Transactions on Knowledge and Data Engineering} 33(3) (2021), 921--934.
+  \nextitem
+  \paper{\href{https://ojs.aaai.org/index.php/AAAI/article/view/4463}{SVM-Based Deep Stacking Networks}}, with Jingyuan Wang and Junjie Wu. \emph{Proceedings of the AAAI Conference on Artificial Intelligence} 33(1) (2019), 5273--5280.}
+
+\cvsection{Selected\\Honors}{%
+  \dated{American Finance Association PhD Travel Grant}{2026}
+  \dated{Tsinghua University Computational Social Science Award Program}{2025}
+  \dated{Best Doctoral Paper, China Information Economics Society Annual Meeting}{2024}
+  \dated{National Scholarship}{2019}}
+
+\cvsection{Selected\\Teaching}{%
+  \dated{Teaching Assistant, Econometrics I, Tsinghua University}{2022, 2023, 2025}
+  \dated{Advised on undergraduate theses at Fudan University and Tsinghua University}{2025}}
+\end{document}
